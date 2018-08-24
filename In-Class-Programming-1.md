@@ -80,7 +80,7 @@ Android Studio is an officially integrated development environment for Google's 
 
 ## IONIC, NODE And NPM : 
 
-The hybrid mobile app can be developed using Ionic which is a completely open source SDK. Node JS is a cross-platform to run javascript. The following screenshot shows the versions of Ionic, Node and Npm.
+The hybrid mobile app can be developed using Ionic which is a complete open source SDK. Node JS is a cross-platform to run javascript. The following screenshot shows the versions of Ionic, Node and Npm.
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Screenshot%20(33).png)
 
