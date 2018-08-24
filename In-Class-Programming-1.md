@@ -20,10 +20,10 @@ The following are the screenshots of the GitHub account creation with repositori
 ## GITHUB DESKTOP AND GIT SHELL:
 The following are the screenshots of GitHub Desktop and Git Shell. Cloned the Sample repository to the local machine, added Source and Destination folders and Sample Image to the repository.
 
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Git%20Hub%20Desktop.png)
-
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Git%20Hub%20Desktop%20with%20cloned%20Repositories.png)
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Git%20Hub%20with%20Sample%20picture%20in%20it.png)
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Git%20Bash.png)
+
+##
