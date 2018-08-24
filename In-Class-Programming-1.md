@@ -36,7 +36,7 @@ GitHub is an application which provides services to store the computing code(any
 
 ## GITHUB DESKTOP AND GIT SHELL:
 
-Repositories are being Cloned to the local machine. Source folders and Destination folders are added to the repositories. A Sample Image is being added to the Sample repository. The following are the screenshots of GitHub Desktop and Git Shell.
+Repositories are being Cloned to the local machine. Source folders and Destination folders are added to the repositories. A Sample Image is being added to the Sample Repository. The following are the screenshots of GitHub Desktop and Git Shell.
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Git%20Hub%20Desktop%20with%20cloned%20Repositories.png)
 
@@ -52,20 +52,19 @@ ZenHub is an extension of the GitHub Software which provides several features by
 
 ## Creately Account:
 
-Creately tool is used for the creation of UML diagrams. The following screenshot shows the creation of Creately account 
+Creately is used for the creation of UML diagrams. The following screenshot shows the creation of Creately account 
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Creately.png)
 
 ## Webstorm:
 
-The following screenshot shows installed WebStorm
+WebStorm is a cross-platform mainly used for the development of Web, JavaScript and TypeScript. The following screenshot shows installed WebStorm.
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/webstorm.png)
 
 ## BRACKETS :
 
-
-The following screenshot shows installed Brackets
+Brackets is a text editor mainly used for the Web development The following screenshot shows installed Brackets
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Brakets.png)
 
