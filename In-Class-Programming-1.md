@@ -1,8 +1,10 @@
-**Name**      : Sai Sampath Kumar Raigiri
+**Name**       : Sai Sampath Kumar Raigiri
 
-**Class Id**  : 41
+**Student Id** : 16273371
 
-**Mail Id**   : srtwr@mail.umkc.edu
+**Class Id**   : 41
+
+**Mail Id**    : srtwr@mail.umkc.edu
 
 **Professor** : Yug Yung Lee
 
