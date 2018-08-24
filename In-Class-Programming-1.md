@@ -52,7 +52,7 @@ ZenHub is an extension of the GitHub Software which provides several features by
 
 ## Creately Account:
 
-We use Creately for the creation of UML diagrams. The following screenshot shows the creation of Creately account 
+Creately tool is used for the creation of UML diagrams. The following screenshot shows the creation of Creately account 
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Creately.png)
 
