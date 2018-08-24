@@ -26,8 +26,27 @@ The following are the screenshots of GitHub Desktop and Git Shell. Cloned the Sa
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Creating%20Sample%20reposiotry%20and%20Sample%20file.png)
 
-##ZEHHUB
+## ZEHHUB:
 
 The following screenshot shows that ZenHub extension has been added to the browser'
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Creating%20ZenHub%20Extension.png)
+
+## Creately Account:
+
+The following screenshot shows the creation of Creately account 
+
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Creately.png)
+
+## Webstorm Installation:
+
+The following screenshot shows installed WebStorm
+
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/webstorm.png)
+
+## Brakets Installation:
+
+The following screenshot shows installed Brakets
+
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Brakets.png)
+
