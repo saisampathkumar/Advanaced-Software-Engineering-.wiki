@@ -8,10 +8,23 @@
 
 **Professor**: Yug Yung Lee
 
-**Course**: CS5551 Advanced Software Engineering
+**Course code**: CS5551 
 
-**Assignment Objective**: To install all required software
+**Course name**: Advanced Software Engineering
 
+The main purpose of this assignment is to install all the following software
+
+* GitHub
+
+* ZenHub
+
+* Creately
+
+* WebStorm
+
+* Brackets IDE'S
+
+* 
 ## GITHUB:
 
 GitHub is an application which provides services to store the computing code(any code), track the bugs, requesting features to update into the project, maintain communication with the project team and complete certain coding tasks in time. Using this application we can work both online and offline to make our code safe and secure using GitHub Desktop Application and Git Shell Software.
@@ -23,7 +36,7 @@ The following are the screenshots of the GitHub account creation with repositori
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/GitHub%20Online%20With%20Repositories.png)
 
 ## GITHUB DESKTOP AND GIT SHELL:
-The following are the screenshots of GitHub Desktop and Git Shell. Cloned the Sample repository to the local machine, added Source and Destination folders and Sample Image to the repository.
+The following are the screenshots of GitHub Desktop and Git Shell. Sample repository is being Cloned to the local machine, Source folder, Destination folders and Sample Image are added to the repository.
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Git%20Hub%20Desktop%20with%20cloned%20Repositories.png)
 
@@ -35,7 +48,7 @@ The following are the screenshots of GitHub Desktop and Git Shell. Cloned the Sa
 
 ZenHub is an extension of the GitHub Software which provides several features by making tasks in our project easier depending upon the issues. Creating deadlines, tracking the velocity of the team members in the project, to know project status, getting reports of the project are the some of the actions which we can perform using ZenHub. 
 
-The following screenshot shows that ZenHub extension has been added to the browser'
+The following screenshot shows that account creation in ZenHub and extension has been added to the browser'
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Creating%20ZenHub%20Extension.png)
 
@@ -51,9 +64,9 @@ The following screenshot shows installed WebStorm
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/webstorm.png)
 
-## BRAKETS :
+## BRACKETS :
 
-The following screenshot shows installed Brakets
+The following screenshot shows installed Brackets
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Brakets.png)
 
