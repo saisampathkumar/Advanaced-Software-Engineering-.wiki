@@ -8,9 +8,7 @@
 
 **Professor**: Yug Yung Lee
 
-**Course code**: CS5551 
-
-**Course name**: Advanced Software Engineering
+**Course**: CS5551-Advanced Software Engineering
 
 ## Assignment Objective:
 
