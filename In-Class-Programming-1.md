@@ -36,7 +36,7 @@ GitHub is an application which provides services to store the computing code(any
 
 ## GITHUB DESKTOP AND GIT SHELL:
 
-Repositories are being Cloned to the local machine. Source folder, Destination folders and Sample Image are added to the repository. The following are the screenshots of GitHub Desktop and Git Shell.
+Repositories are being Cloned to the local machine. Source folders, Destination folders and a Sample Image are added to the repository. The following are the screenshots of GitHub Desktop and Git Shell.
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Git%20Hub%20Desktop%20with%20cloned%20Repositories.png)
 
