@@ -24,6 +24,6 @@ The following are the screenshots of GitHub Desktop and Git Shell. Cloned the Sa
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Git%20Hub%20with%20Sample%20picture%20in%20it.png)
 
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Git%20Bash.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Creating%20Sample%20reposiotry%20and%20Sample%20file.png)
 
 ##
