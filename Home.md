@@ -1,1 +1,1 @@
-Welcome to the CS5551_41_ICP wiki!
+# Welcome to the In Class Programming wiki!
