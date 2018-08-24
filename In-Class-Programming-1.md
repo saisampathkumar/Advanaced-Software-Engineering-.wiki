@@ -1,16 +1,21 @@
-**Name**       : Sai Sampath Kumar Raigiri
+**Name**: Sai Sampath Kumar Raigiri
 
-**Student Id** : 16273371
+**Student Id**: 16273371
 
-**Class Id**   : 41
+**Class Id**: 41
 
-**Mail Id**    : srtwr@mail.umkc.edu
+**Mail Id**: srtwr@mail.umkc.edu
 
 **Professor**: Yug Yung Lee
+
+**Course**: CS5551 Advanced Software Engineering
 
 **Assignment Objective**: To install all required software
 
 ## GITHUB:
+
+GitHub is an application which provides services to store the computing code(any code), track the bugs, requesting features to update into the project, maintain communication with the project team and complete certain coding tasks in time. Using this application we can work both online and offline to make our code safe and secure using GitHub Desktop Application and Git Shell Software.
+
 The following are the screenshots of the GitHub account creation with repositories
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/GitHub%20Online%20Account.png)
@@ -27,6 +32,8 @@ The following are the screenshots of GitHub Desktop and Git Shell. Cloned the Sa
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Creating%20Sample%20reposiotry%20and%20Sample%20file.png)
 
 ## ZEHHUB:
+
+ZenHub is an extension of the GitHub Software which provides several features by making our tasks clear depending upon the issues.
 
 The following screenshot shows that ZenHub extension has been added to the browser'
 
