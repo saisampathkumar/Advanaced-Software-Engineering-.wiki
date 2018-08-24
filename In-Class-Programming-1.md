@@ -77,7 +77,7 @@ JDK V 10.0.2 is being installed before installing Android Studio
 
 Android Studio is an officially integrated development environment for Google's Android operating system, designed specifically for Android development. The following screenshot shows installed Android Studio V3.1.4
 
-https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Android%20Studio.png
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Android%20Studio.png)
 
 ## IONIC, NODE And NPM : 
 
