@@ -46,7 +46,7 @@ Repositories are being Cloned to the local machine. Source folders and Destinati
 
 ## ZEHHUB:
 
-ZenHub is an extension of the GitHub Software which provides several features by making tasks in our project easier depending upon the issues. Creating deadlines, tracking the velocity of the team members in the project, to know project status, getting reports of the project are the some of the actions which we can perform using ZenHub. The following screenshot shows that account creation in ZenHub and extension has been added to the browser'
+ZenHub is an extension of the GitHub Software which provides several features by making tasks in our project easier depending upon the issues. Creating deadlines, tracking the velocity of the team members in the project, to know project status, getting reports of the project are the some of the actions which we can perform using ZenHub. The following screenshot shows that account creation in ZenHub and extension which is added to the browser'
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Creating%20ZenHub%20Extension.png)
 
