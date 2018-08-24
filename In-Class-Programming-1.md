@@ -6,5 +6,7 @@
 
 **Mail Id**    : srtwr@mail.umkc.edu
 
-**Professor** : Yug Yung Lee
+**Professor**  : Yug Yung Lee
+
+**Assignment Objective**: To install all required softwares
 
