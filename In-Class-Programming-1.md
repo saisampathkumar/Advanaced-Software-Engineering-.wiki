@@ -1,16 +1,16 @@
-* **Name**: Sai Sampath Kumar Raigiri
+**Name**: Sai Sampath Kumar Raigiri
 
-* **Student Id**: 16273371
+**Student Id**: 16273371
 
-* **Class Id**: 41
+**Class Id**: 41
 
-* **Mail Id**: srtwr@mail.umkc.edu
+**Mail Id**: srtwr@mail.umkc.edu
 
-* **Professor**: Yug Yung Lee
+**Professor**: Yug Yung Lee
 
-* **Course code**: CS5551 
+**Course code**: CS5551 
 
-* **Course name**: Advanced Software Engineering
+**Course name**: Advanced Software Engineering
 
 ## Assignment Objective:
 
