@@ -34,9 +34,7 @@ The main purpose of this assignment is to install all the following software
 
 ## GITHUB:
 
-GitHub is an application which provides services to store the computing code(any code), track the bugs, requesting features to update into the project, maintain communication with the project team and complete certain coding tasks in time. Using this application we can work both online and offline to make our code safe and secure using GitHub Desktop Application and Git Shell Software.
-
-The following are the screenshots of the GitHub account creation with repositories
+GitHub is an application which provides services to store the computing code(any code), track the bugs, requesting features to update into the project, maintain communication with the project team and complete certain tasks in time. Using this application we can work both online and offline to make our code safe and secure using GitHub Desktop Application and Git Shell Software. The following are the screenshots of the GitHub account creation with repositories
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/GitHub%20Online%20Account.png)
 
