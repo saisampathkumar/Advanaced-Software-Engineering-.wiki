@@ -1,1 +1,1 @@
-# Welcome to the In Class Programming wiki!
+# In Class Programming 1
