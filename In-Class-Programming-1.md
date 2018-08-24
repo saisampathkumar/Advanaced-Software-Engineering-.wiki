@@ -44,17 +44,21 @@ The following screenshot shows installed WebStorm
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/webstorm.png)
 
-## Brakets :
+## BRAKETS :
 
 The following screenshot shows installed Brakets
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Brakets.png)
 
-## Android Installation : 
+## ANDROID STUDIO : 
 
 The following screenshot shows installed Android Studio V3.1.4
 
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Android%20Studio%20loading.png)
+https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Android%20Studio.png
 
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Android%20Studio%20project%20creation.png)
+## IONIC, NODE And NPM : 
+
+The following screenshot shows the versions of Ionic, Node and Npm
+
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Screenshot%20(33).png)
 
