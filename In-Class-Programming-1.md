@@ -38,7 +38,7 @@ GitHub is an application which provides services to store the computing code(any
 
 ## GITHUB DESKTOP AND GIT SHELL:
 
-Repository named Sample is being Cloned to the local machine, Source folder, Destination folders and Sample Image are added to the repository. The following are the screenshots of GitHub Desktop and Git Shell.
+Repositories are being Cloned to the local machine. Source folder, Destination folders and Sample Image are added to the repository. The following are the screenshots of GitHub Desktop and Git Shell.
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Git%20Hub%20Desktop%20with%20cloned%20Repositories.png)
 
@@ -54,7 +54,7 @@ ZenHub is an extension of the GitHub Software which provides several features by
 
 ## Creately Account:
 
-We use Creately for the creation of a UML diagrams. The following screenshot shows the creation of Creately account 
+We use Creately for the creation of UML diagrams. The following screenshot shows the creation of Creately account 
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Creately.png)
 
@@ -77,7 +77,7 @@ JDK V 10.0.2 is being installed before installing Android Studio
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Java%20version.png)
 
-Android Studio is an officially integrated development environment for Google's Android operating system, designed specifically for Android development.The following screenshot shows installed Android Studio V3.1.4
+Android Studio is an officially integrated development environment for Google's Android operating system, designed specifically for Android development. The following screenshot shows installed Android Studio V3.1.4
 
 https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/Android%20Studio.png
 
