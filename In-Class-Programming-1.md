@@ -17,3 +17,6 @@ The following are the screenshots of the GitHub account creation with repositori
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP1/Destination/GitHub%20Online%20With%20Repositories.png)
 
+## GITHUB DESKTOP AND GIT SHELL:
+The following are the screenshots of GitHub Desktop and Git Shell. Cloned the repositories to the local machine, added Source and Destination folders to the repository
+
