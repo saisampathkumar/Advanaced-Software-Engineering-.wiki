@@ -56,10 +56,12 @@ Bellow screenshots describe the code used for the application involves all tools
 ### 3
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP2/Destination/Code%203.png)
 
-###4
+### 4
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP2/Destination/Code%204.png)
 
 ## References
 * http://api.wunderground.com/api/4bbbc25f4f5946dd/hourly/q/state%20code/cityname.json
 
 #Patner's Wiki Page : 
+
+https://github.com/veereshthotygar/CS5551_team_1-2_ICP/wiki/In-Class-Programming-2
