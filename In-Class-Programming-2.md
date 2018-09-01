@@ -25,7 +25,7 @@ The main purpose of this assignment is to create a single page application consi
 ## Languages used:
 1. HTML
 2. CSS
-3. Java Script
+3. JavaScript
 
 ## Frameworks Used:
 1. BootStrap
@@ -62,6 +62,6 @@ Bellow screenshots describe the code used for the application involves all tools
 ## References
 * http://api.wunderground.com/api/4bbbc25f4f5946dd/hourly/q/state%20code/cityname.json
 
-#Patner's Wiki Page : 
+# Patner's Wiki Page : 
 
 https://github.com/veereshthotygar/CS5551_team_1-2_ICP/wiki/In-Class-Programming-2
