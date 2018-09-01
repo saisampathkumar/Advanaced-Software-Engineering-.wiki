@@ -1,14 +1,16 @@
-# **Name**: Sai Sampath Kumar Raigiri
+## **Name**: Sai Sampath Kumar Raigiri
 
-# **Class Id**: 41
+## **Class Id**: 41
 
-# **Mail Id**: srtwr@mail.umkc.edu
+## **Mail Id**: srtwr@mail.umkc.edu
 
-# **Professor**: Yug Yung Lee
+## **Professor**: Yug Yung Lee
 
-# **Course**: CS5551-Advanced Software Engineering
+## **Course**: CS5551-Advanced Software Engineering
 
-# Assignment Objective:
+
+
+## Assignment Objective:
 
 The main purpose of this assignment is to create a single page application consisting of two texts which accept State Code and City Name using HTML, CSS, bootstrap and Angular JS to display the temperature and weather conditions for the next five hours.
 
