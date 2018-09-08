@@ -88,8 +88,8 @@ Below screenshots describe the code used for the application involves all tools,
 
 ## References
 
-1. https://api.nutritionix.com/v1_1/search/“Your search term”?results=0:1&fields=*&appId=”Your app ID”&appKey=”Your API key”
-2. https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=f61d1286-72ec-4d67-a0a2-16969a62acac&password=4AmGC8jSSy5G&text=”Your search term”
+1. NUTRIONIX API = https://api.nutritionix.com/v1_1/search/“Your search term”?results=0:1&fields=*&appId=”Your app ID”&appKey=”Your API key”
+2. WATSON'S TEXT TO SPEECH CONVERTER API = https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=f61d1286-72ec-4d67-a0a2-16969a62acac&password=4AmGC8jSSy5G&text=”Your search term”
 
 ## Partner's Wiki Page
 
