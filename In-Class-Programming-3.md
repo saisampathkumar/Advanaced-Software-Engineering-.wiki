@@ -21,18 +21,18 @@ The main purpose of this assignment is to perform two tasks
 These tasks can be done by using Nutritionixand IBM Watson text to speech API’s in the HTML, CSS, bootstrap and Angular JS.
 
 ## Tools Used:
-1.WebStorm
-2.Google Chrome
-3.GitHub Desktop
+1. WebStorm
+2. Google Chrome
+3. GitHub Desktop
 
 ## Languages Used:
-1.HTML
-2.CSS
-3.JavaScript
+1. HTML
+2. CSS
+3. JavaScript
 
 ## Frameworks Used:
-1.BootStrap
-2.Angular JS
+1. BootStrap
+2. Angular JS
 
 ## Launch page:
 Below is the first launch page where we can see different options
@@ -55,6 +55,10 @@ Below is the Image for the second searched item
 Below is the output image after searching for the second item
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/Result%20for%20the%20dish%202.png)
+
+## Audio Output Button
+The following image describes the play button to play the searched keyword
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/Audio%20Button.png) 
 
 ## Code:
 Below screenshots describe the code used for the application involves all tools, languages, and frameworks used
