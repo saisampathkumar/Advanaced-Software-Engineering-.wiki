@@ -35,27 +35,58 @@ These tasks can be done by using Nutritionixand IBM Watson text to speech API’
 2.Angular JS
 
 ## Launch page:
-Bellow is the first launch page where we can see different options
+Below is the first launch page where we can see different options
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/Launch%20page.png) 
 
 ## First Input:
-Bellow is the image for the first searched item 
+Below is the image for the first searched item 
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/Searching%20for%20dish%201.png)
 
-Bellow is the Output image after searching for the first item 
+Below is the Output image after searching for the first item 
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/Result%20of%20the%20searched%20dish%202.png)
 ##Second Input:
-Bellow is the Image for the second searched item
+Below is the Image for the second searched item
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/Searching%20for%20dish%202.png)
 
-Bellow is the output image after searching for the second item
+Below is the output image after searching for the second item
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/Result%20for%20the%20dish%202.png)
 
 ## Code:
-Bellow screenshots describe the code used for the application involves all tools, languages, and frameworks used
+Below screenshots describe the code used for the application involves all tools, languages, and frameworks used
 
+### HTML Code:
+
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/1.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/2.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/3.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/4.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/5.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/6.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/7.png)
+
+### Script Code:
+
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/8.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/9.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/10.png)
+
+### Body Style Code:
+
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/11.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/12.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/13.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/14.png)
+
+## References
+
+1.https://api.nutritionix.com/v1_1/search/“Your search term”?results=0:1&fields=*&appId=”Your app ID”&appKey=”Your API key”
+2.https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=f61d1286-72ec-4d67-a0a2-16969a62acac&password=4AmGC8jSSy5G&text=”Your search term”
+
+## Partner's Wiki Page
+
+https://github.com/veereshthotygar/CS5551_team_1-2_ICP/wiki/In-Class-Programming-3
