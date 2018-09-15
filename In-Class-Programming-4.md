@@ -40,6 +40,7 @@ Below is being translated from English to Spanish
 
 
 ## Video Link:
-![](https://www.youtube.com/watch?v=b8etmrr3KRs)
+
+(https://www.youtube.com/watch?v=b8etmrr3KRs)
 
 
