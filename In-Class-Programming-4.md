@@ -33,21 +33,13 @@ Below is the first launch page where we can enter login credentials and log in i
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP4/Documentation/Login.png)
 
-## First Input:
+## Inputs And Outputs:
 Below is being translated from English to Spanish
 
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP4/Documentation/English%20to%20Spanish.png) 
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP4/Documentation/PhotoGrid_1536988898500.jpg)
 
-## Second Input:
-Below is being translated from English to Spanish
-
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP4/Documentation/English%20to%20Spanish.png) 
-
-## Third Input:
-Below is being translated from English to Spanish
-
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP4/Documentation/English%20to%20Spanish.png) 
 
 ## Video Link:
+![](https://www.youtube.com/watch?v=b8etmrr3KRs)
 
 
