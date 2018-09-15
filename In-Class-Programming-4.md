@@ -58,4 +58,8 @@ Below picture describes the URL code
 
 (https://www.youtube.com/watch?v=b8etmrr3KRs)
 
+## Partners Link
+
+https://github.com/veereshthotigar/CS5551_team_1-2_ICP/wiki/In-Class-Programming-4
+
 
