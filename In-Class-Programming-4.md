@@ -54,7 +54,6 @@ Below picture describes the URL code
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP4/Documentation/URL.png)
 
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP4/Documentation/Password.png)
 ## Video Link:
 
 (https://www.youtube.com/watch?v=b8etmrr3KRs)
