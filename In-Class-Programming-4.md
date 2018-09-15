@@ -40,17 +40,17 @@ Below is being translated from English to Spanish
 
 ## Code:
 ### 1.Password:
-Below picture describes the change in the login credentials
+Below picture describes the change in the login credentials, which are used to login into the application.
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP4/Documentation/Password.png)
 
 ### 2.Language Snipper code:
-Below picture describes the source and target language.
+Below picture describes the source language and target language Snipper code to display the drop-down button in the application.
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP4/Documentation/Snipper%20Code.png)
 
 ### 3.URL Code:
-Below picture describes the URL code 
+Below picture describes the URL code which accepts input and gives the response to display the converted text
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP4/Documentation/URL.png)
 
@@ -64,12 +64,17 @@ Below picture describes the URL code
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP4/Documentation/Content%20Translate.png)
 
+
 ## Conclusion: 
 Learned how to create a basic application by converting input text into another required language using API.
 
 ## Video Link:
 
-(https://www.youtube.com/watch?v=b8etmrr3KRs)
+https://www.youtube.com/watch?v=b8etmrr3KRs
+
+## Reference:
+
+https://developer.android.com/training/basics/firstapp/creating-project
 
 ## Partners Link
 
