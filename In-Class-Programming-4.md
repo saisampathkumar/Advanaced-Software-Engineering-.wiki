@@ -38,7 +38,23 @@ Below is being translated from English to Spanish
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP4/Documentation/PhotoGrid_1536988898500.jpg)
 
+## Code:
+### 1.Password:
+Below picture describes the change in the login credentials
 
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP4/Documentation/Password.png)
+
+### 2.Language Snipper code:
+Below picture describes the source and target language.
+
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP4/Documentation/Snipper%20Code.png)
+
+### 3.URL Code:
+Below picture describes the URL code 
+
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP4/Documentation/URL.png)
+
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP4/Documentation/Password.png)
 ## Video Link:
 
 (https://www.youtube.com/watch?v=b8etmrr3KRs)
