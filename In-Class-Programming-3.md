@@ -37,54 +37,54 @@ These tasks can be done by using Nutritionixand IBM Watson text to speech API’
 ## Launch page:
 Below is the first launch page where we can see different options
 
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/Launch%20page.png) 
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Documentation/Launch%20page.png) 
 
 ## First Input:
 Below is the image for the first searched item 
 
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/Searching%20for%20dish%201.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Documentation/Searching%20for%20dish%201.png)
 
 Below is the Output image after searching for the first item 
 
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/Result%20of%20the%20searched%20dish%202.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Documentation/Result%20of%20the%20searched%20dish%202.png)
 ##Second Input:
 Below is the Image for the second searched item
 
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/Searching%20for%20dish%202.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Documentation/Searching%20for%20dish%202.png)
 
 Below is the output image after searching for the second item
 
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/Result%20for%20the%20dish%202.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Documentation/Result%20for%20the%20dish%202.png)
 
 ## Audio Output Button
 The following image describes the play button to play the searched keyword
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/Audio%20Button.png) 
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Documentation/Audio%20Button.png) 
 
 ## Code:
 Below screenshots describe the code used for the application involves all tools, languages, and frameworks used
 
 ### HTML Code:
 
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/1.png)
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/2.png)
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/3.png)
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/4.png)
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/5.png)
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/6.png)
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/7.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Documentation/1.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Documentation/2.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Documentation/3.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Documentation/4.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Documentation/5.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Documentation/6.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Documentation/7.png)
 
 ### Script Code:
 
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/8.png)
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/9.png)
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/10.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Documentation/8.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Documentation/9.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Documentation/10.png)
 
 ### Body Style Code:
 
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/11.png)
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/12.png)
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/13.png)
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Destination/14.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Documentation/11.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Documentation/12.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Documentation/13.png)
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP3/Documentation/14.png)
 
 ## Video Link:
 https://www.youtube.com/watch?v=s_72kUuLaBQ&t=85s
