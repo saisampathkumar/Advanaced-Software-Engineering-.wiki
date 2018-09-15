@@ -29,6 +29,25 @@ The main purpose of this assignment is to perform two tasks
 2. XML
 
 ## Launch page:
-Below is the first launch page where we can see different options
+Below is the first launch page where we can enter login credentials and log in into application.
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP4/Documentation/Login.png)
+
+## First Input:
+Below is being translated from English to Spanish
+
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP4/Documentation/English%20to%20Spanish.png) 
+
+## Second Input:
+Below is being translated from English to Spanish
+
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP4/Documentation/English%20to%20Spanish.png) 
+
+## Third Input:
+Below is being translated from English to Spanish
+
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP4/Documentation/English%20to%20Spanish.png) 
+
+## Video Link:
+
+
