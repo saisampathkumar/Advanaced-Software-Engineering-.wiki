@@ -54,6 +54,19 @@ Below picture describes the URL code
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP4/Documentation/URL.png)
 
+## Layouts:
+
+1. Content Login Layout:
+
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP4/Documentation/Content%20Logout.png)
+ 
+2. Content Translate Layout:
+
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP4/Documentation/Content%20Translate.png)
+
+## Conclusion: 
+Learned how to create a basic application by converting input text into another required language using API.
+
 ## Video Link:
 
 (https://www.youtube.com/watch?v=b8etmrr3KRs)
