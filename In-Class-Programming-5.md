@@ -12,6 +12,13 @@
 * Sai Sampath Kumar Raigiri : Class ID 41
 * Veeresh Thotigar : Class ID 53
 
+## Tools Used:
+1. Android Studio 
+2. GitHub Desktop
+
+## Languages Used:
+1. Java
+2. XML
 
 ## Assignment Objective:
 
