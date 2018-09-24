@@ -24,14 +24,19 @@
 
 The main purpose of this assignment is to display user’s current location with a marker on the map along with coordinate details ie., latitude and longitude details.
 
+## 1. Creating a New Map Project:
 
-## 1. Getting and providing the Key : 
+Using Android Studio by creating a Map Activity we can get the map Fragment XML file to get the map view as an application on the android phone. Below picture describes the selection of activity such as maps activity.
+
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP5/Documentation/Creating%20New%20Project.png)
+
+## 2. Getting and providing the Key : 
 
 Below ScreenShot provides the information about creating a project in google console and getting the key to provide it in the google_maps_api.xml file.
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP5/Documentation/Key.png)
 
-## 2. Main Code:
+## 3. Main Code:
 
 Below ScreenShot provides the information about getting the permissions, retrieving the location coordinates and adding the marker on the map.
 
@@ -41,9 +46,9 @@ As per the requirement, Latitude and Longitude details are also displayed on the
  
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP5/Documentation/Main%20Code.png)
 
-## 3. OutPut :
+## 4. OutPut :
 
-Below Screenshot display the output of the application ie., the marker with latitude and longitude on the Google Map.
+Below Screenshot display the output of the application having the marker with latitude and longitude on the Google Map.
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP5/Documentation/Location.png)
 
