@@ -57,6 +57,8 @@ https://www.youtube.com/watch?v=5d6EozIt5vQ
 
 2. https://developers.google.com/maps/documentation/android-sdk/current-place-tutorial
 
+## Partner's Wiki Page:
 
+https://github.com/veereshthotigar/CS5551_team_1-2_ICP/wiki/In-Class-Programming-5
 
 
