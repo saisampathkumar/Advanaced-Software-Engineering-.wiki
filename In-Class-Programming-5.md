@@ -33,8 +33,12 @@ Below ScreenShot provides the information about creating a project in google con
 
 ## 2. Main Code:
 
-Below ScreenShot provides the information about getting the permissions, retrieving the location coordinates, adding the marker on the map and displaying on the application.
+Below ScreenShot provides the information about getting the permissions, retrieving the location coordinates and adding the marker on the map.
 
+Location coordinates are retrieved from the Location Services.
+A marker is used to display the current location of the user.
+As per the requirement, Latitude and Longitude details are also displayed on the head of the marker this was done by using the "addMarker" object which is being inherited from the GoogleMaps class.
+ 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP5/Documentation/Main%20Code.png)
 
 ## 3. OutPut :
@@ -42,4 +46,17 @@ Below ScreenShot provides the information about getting the permissions, retriev
 Below Screenshot display the output of the application ie., the marker with latitude and longitude on the Google Map.
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP5/Documentation/Location.png)
+
+## Video Link:
+
+https://www.youtube.com/watch?v=5d6EozIt5vQ
+
+## Reference:
+
+1. https://console.developers.google.com/apis/dashboard?project=location-app-217018&duration=PT1H
+
+2. https://developers.google.com/maps/documentation/android-sdk/current-place-tutorial
+
+
+
 
