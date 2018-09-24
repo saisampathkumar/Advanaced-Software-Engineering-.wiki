@@ -52,6 +52,10 @@ Below Screenshot display the output of the application having the marker with la
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP5/Documentation/Location.png)
 
+## Conclusion:
+
+Creation of a basic Map application using Google API and Location Services. This can be used in the other developing real-time applications to get the user location. 
+
 ## Video Link:
 
 https://www.youtube.com/watch?v=5d6EozIt5vQ
