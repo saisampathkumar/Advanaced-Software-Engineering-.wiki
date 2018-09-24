@@ -32,7 +32,7 @@ Using Android Studio by creating a Map Activity we can get the map Fragment XML 
 
 ## 2. Getting and providing the Key : 
 
-Below ScreenShot provides the information about creating a project in google console and getting the key to provide it in the google_maps_api.xml file.
+Below ScreenShot provides the information about creating a project in google console website and getting the key from that website to provide it in the google_maps_api.xml file.
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP5/Documentation/Key.png)
 
