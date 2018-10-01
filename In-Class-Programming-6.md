@@ -45,9 +45,13 @@ Using the visual studios we can edit the ionic app as shown in the bellow Pictur
 
 ## login page:
 
+Below picture describes the login page. After entering the valid credentials the screen will be redirected to the Home page. If we click the register button then the screen will be redirected to the Registration page.
+
 <img src="https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP6/Documentation/Login%20page.png" width="250px"  height="400px"/>
 
 ## Registration Page:
+
+Below picture describes the registration page.
 
 <img src="https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP6/Documentation/Register%20page%201.png" width="250px"  height="400px"/>
 
@@ -55,8 +59,14 @@ Using the visual studios we can edit the ionic app as shown in the bellow Pictur
 
 the following pictures represent the remaining pages which we can navigate through the bottom tab bar
 
-<img src="https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP6/Documentation/Register%20page%201.png" width="250px"  height="400px"/>
+1. Home page:
+<img src="https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP6/Documentation/Home%20page.png" width="250px"  height="400px"/>
 
+2. About page:
+<img src="https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP6/Documentation/About%20page.png" width="250px"  height="400px"/>
+
+3. Contact Page
+<img src="https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP6/Documentation/Contact%20page.png" width="250px"  height="400px"/>
 
 ## Running the developed app:
 
@@ -70,7 +80,7 @@ using the following command the same ionic application is being executed on the 
 
 The following picture describes the deployment of the ionic application in the web browser
 
-<img src="https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP6/Documentation/Ionic%20Serve.PNG" width="600px"  height="600px"/>
+<img src="https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP6/Documentation/Ionic%20Serve.PNG" width="800px"  height="600px"/>
 
 ## Conclusion:
 
