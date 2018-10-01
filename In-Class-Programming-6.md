@@ -51,6 +51,13 @@ Using the visual studios we can edit the ionic app as shown in the bellow Pictur
 
 <img src="https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP6/Documentation/Register%20page%201.png" width="250px"  height="400px"/>
 
+## Home, about and Contact page:
+
+the following pictures represent the remaining pages which we can navigate through the bottom tab bar
+
+<img src="https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP6/Documentation/Register%20page%201.png" width="250px"  height="400px"/>
+
+
 ## Running the developed app:
 
 Using the following command the ionic application is being executed on the web application
@@ -64,6 +71,10 @@ using the following command the same ionic application is being executed on the 
 The following picture describes the deployment of the ionic application in the web browser
 
 <img src="https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP6/Documentation/Ionic%20Serve.PNG" width="600px"  height="600px"/>
+
+## Conclusion:
+
+we have learnt to build a basic ionic app with a login page and registration page
 
 ## Video Link:
 
