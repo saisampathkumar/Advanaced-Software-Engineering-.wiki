@@ -96,7 +96,6 @@ The following picture describes the deployment of the ionic application in the w
 we have learnt to build a basic ionic app with a login page and registration page
 
 ## Video Link:
-
 1. Explanation of the code:
 
 https://www.youtube.com/watch?v=XidPE7Dk4Wk
