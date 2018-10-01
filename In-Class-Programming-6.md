@@ -22,6 +22,7 @@ The main purpose of this assignment is to Create a simple ionic application usin
 1. Visual Studio Code
 2. Command Prompt
 3. GitHub Desktop
+4. Google Chrome
 
 ## Languages Used:
 1. HTML
