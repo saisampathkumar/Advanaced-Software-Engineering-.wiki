@@ -97,7 +97,7 @@ we have learnt to build a basic ionic app with a login page and registration pag
 
 ## Video Link:
 
-https://www.youtube.com/watch?v=KrF13jKog_8
+https://www.youtube.com/watch?v=XidPE7Dk4Wk
 
 ## References Link:
 
