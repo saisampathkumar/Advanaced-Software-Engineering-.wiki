@@ -97,7 +97,13 @@ we have learnt to build a basic ionic app with a login page and registration pag
 
 ## Video Link:
 
+1. Explanation of the code:
+
 https://www.youtube.com/watch?v=XidPE7Dk4Wk
+
+2.Execution of the code in Android Phone:
+
+https://www.youtube.com/watch?v=KrF13jKog_8
 
 ## References Link:
 
