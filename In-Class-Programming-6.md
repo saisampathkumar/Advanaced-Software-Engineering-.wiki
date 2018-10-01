@@ -15,12 +15,13 @@
 ## Assignment Objective:
 
 The main purpose of this assignment is to Create a simple ionic application using any of the ionic templates [tabs, sidemenu]
-1. Login Page with [ username, password] fields, buttons [login]and [new user?], which takes to the register page.
-2. Register Page with [Username, first name, Last name, Password, Confirm password] fields and [Register] button
+1. Login Page with Username, Password fields and with Login and Register Buttons, which takes to the register page.
+2. Register Page with Username, First name, Last name, Password, Confirm password fields and a Register button
 
 ## Tools Used:
 1. Visual Studio Code
-2. GitHub Desktop
+2. Command Prompt
+3. GitHub Desktop
 
 ## Languages Used:
 1. HTML
