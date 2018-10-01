@@ -45,7 +45,8 @@ Using the visual studios we can edit the ionic app as shown in the bellow Pictur
 
 ## login page:
 
-<img src="https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP6/Documentation/Login%20page.png" style="width:250px; height:300px">
+<img src="https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP6/Documentation/Login%20page.png" width=
+"250px"; height="400px">
 
 
 
