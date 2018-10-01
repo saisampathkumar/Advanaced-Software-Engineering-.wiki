@@ -45,7 +45,7 @@ Using the visual studios we can edit the ionic app as shown in the bellow Pictur
 
 ## login page:
 
-After entering the valid credentials the screen will be redirected to the Home page. If we click the register button then the screen will be redirected to the Registration page. Below picture describes the Code used to navigate from login page to home page and registration page.
+After entering the valid credentials the screen will be redirected to the Home page. If we click the register button then the screen will be redirected to the Registration page. Navigation Control method is being called to navigate from one page to another page. Below picture describes the Code used to navigate from login page to home page and registration page.
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP6/Documentation/Navigation%20code.PNG)
 
@@ -53,7 +53,7 @@ After entering the valid credentials the screen will be redirected to the Home p
 
 ## Registration Page:
 
-Below picture describes the registration page.
+Below picture describes the registration page. after entering the valid credentials and registering the screen will be redirected to the home page. navigation control method is being called to navigate from one page to another page.
 
 <img src="https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP6/Documentation/Register%20page%201.png" width="250px"  height="400px"/>
 
