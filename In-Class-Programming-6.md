@@ -32,7 +32,16 @@ Using the command prompt we have to create an ionic app using the following comm
 
 <b>ionic start ICP6 tabs</b>
 
-By running the above command an ionic app with name ICP6 is build with tabs in the main activity page.  
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP6/Documentation/Ionic%20Project%20Creation.PNG)
+
+By running the above command an ionic app with name ICP6 is build with tabs in the main activity page.
+
+## Crating Required pages : 
+
+Using the visual studios we can edit the ionic app as shown in the bellow Picture. I have created a login page and an HTML page as required. 
+
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP6/Documentation/Visual%20Studio.png)
+
 
 ## login page:
 
