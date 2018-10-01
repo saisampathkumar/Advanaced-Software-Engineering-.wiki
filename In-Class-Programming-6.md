@@ -30,7 +30,7 @@ The main purpose of this assignment is to Create a simple ionic application usin
 
 Using the command prompt we have to create an ionic app using the following command
 
-<ionic start ICP6 tabs>
+<b>ionic start ICP6 tabs</b>
 
 By running the above command an ionic app with name ICP6 is build with tabs in the main activity page.  
 
