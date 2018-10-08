@@ -63,6 +63,18 @@ The following picture describes the generated key
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP7/Documentation/Generated%20key.png)
 
+## Running the developed app:
+
+Using the following command the ionic application is being executed on the web application
+
+<b>ionic serve</b>
+
+using the following command the same ionic application is being executed on the android phone.
+
+<b>ionic start run android</b>
+
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP7/Documentation/running%20the%20code.PNG)
+
 ## Generated Output:
 
 With the valid credentials and registering the screen will be redirected to the home page. we have used a camera Plugin to take some pictures in the Home Page as shown in the following picture.
@@ -76,18 +88,6 @@ Using the developed IONIC application with the help of camera plugin we have upl
 The Following picture represents the code used to upload the pictures to the database with certain width and height.
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP7/Documentation/uploading%20the%20pictures.PNG)
-
-## Running the developed app:
-
-Using the following command the ionic application is being executed on the web application
-
-<b>ionic serve</b>
-
-using the following command the same ionic application is being executed on the android phone.
-
-<b>ionic start run android</b>
-
-![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP7/Documentation/running%20the%20code.PNG)
 
 ## Conclusion:
 
