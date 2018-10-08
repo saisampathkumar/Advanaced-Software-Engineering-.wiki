@@ -45,7 +45,7 @@ Using the visual studios we can edit the ionic app as shown in the bellow Pictur
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP7/Documentation/code%20picture.png)
 
-Following picture represents the login and registration page. Login button is used to check the credentials and Register button is used to save the credentials.
+The following picture represents the login and registration page. After entering the valid credentials the screen will be redirected to the Home page using <strong> login </strong> button. If we click the <strong> register </strong> button the credentials are saved as in the data base and then the screen will be redirected to the Registration page.
 
 <img src="https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP7/Documentation/Login%20Page.png" width="300px" height="500px"/>
 
@@ -55,8 +55,7 @@ We have used the following code to check the credentials using firebase Authenti
 
 ## Creating FireBase Account : 
 
-Using google account we can create a FireBase account to generate the key to access the firebase database.
-The following picture describes the creation of a fire base account with different login users.
+Using <strong> google </strong> account we can create a <strong> FireBase </strong> account to generate the key to access the firebase database. The following picture describes the creation of a firebase account with different login users.
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP7/Documentation/Accounts.png)
 
@@ -66,7 +65,7 @@ The following picture describes the generated key
 
 ## Generated Output:
 
-we have used a camera Plugin to take some pictures in the Home Page as shown in the following picture.
+With the valid credentials and registering the screen will be redirected to the home page. we have used a camera Plugin to take some pictures in the Home Page as shown in the following picture.
 
 <img src="https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP7/Documentation/Home%20page.png" width="300px" height="500px"/>
 
@@ -74,10 +73,44 @@ Using the developed IONIC application with the help of camera plugin we have upl
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP7/Documentation/saved%20data%20in%20database.png)
 
-The Following picture represents the code used to upload the pictures to the data base with certain width and height.
+The Following picture represents the code used to upload the pictures to the database with certain width and height.
 
 ![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP7/Documentation/uploading%20the%20pictures.PNG)
 
+## Running the developed app:
+
+Using the following command the ionic application is being executed on the web application
+
+<b>ionic serve</b>
+
+using the following command the same ionic application is being executed on the android phone.
+
+<b>ionic start run android</b>
+
+![](https://github.com/saisampathkumar/CS5551_41_ICP/blob/master/ICP7/Documentation/running%20the%20code.PNG)
+
+## Conclusion:
+
+we have learnt how to build an ionic app with a login page and registration page to save user credentials in the firebase database and access data from the database.
+
 ## Video Link:
 
+1. Explanation of code:
+
+https://www.youtube.com/watch?v=2l-6AWOOfPs
+
+2. Execution of application in Android Phone:
+
 https://www.youtube.com/watch?v=I6v20_9tqbU
+
+## References Link:
+
+https://ionicframework.com/docs/developer-resources/#
+
+https://www.youtube.com/watch?v=o_Egh1WoKvU
+
+https://www.youtube.com/watch?v=qs2n_poLarc
+
+## Partner's Wiki Page:
+
+https://github.com/veereshthotigar/CS5551_team_1-2_ICP/wiki/In-Class-Programming-7
