@@ -20,7 +20,7 @@ The main purpose of this assignment is to Create an application using the client
 
 ## Video Link:
 
-https://www.youtube.com/watch?v=VqEbX2LDz9Y
+<a href="https://www.youtube.com/watch?v=VqEbX2LDz9Y" > In class Programming 8 Explanation</a>
 
 ## Reference Link:
 
