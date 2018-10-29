@@ -22,14 +22,10 @@ The main purpose of this assignment is to create a web service using Node.js fra
 
 ## Video Link:
 
-<a href="https://www.youtube.com/watch?v=1GuJJOJ4GgM" > In class Programming 9 Explanation</a>
+<a href="https://www.youtube.com/watch?v=-o5r22MIxB0" > In class Programming 9 Explanation</a>
 
 ## Reference Link:
 
-* https://mlab.com/home
-* https://www.mongodb.com/download-center?jmp=nav
-* https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/#system-requirements
 * https://expressjs.com/en/guide/routing.html
-* https://www.tutorialspoint.com/articles/introducing-mean-stack-the-new-kid-on-block
-
-https://dashboard.heroku.com/apps/shielded-anchorage-12261
+* https://nodejs.org/en/
+* https://dashboard.heroku.com/apps
